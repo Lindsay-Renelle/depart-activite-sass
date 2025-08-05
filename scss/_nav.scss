@@ -1,0 +1,32 @@
+@import "variables";
+@import "mixin";
+
+nav {
+    background-color: $color-bg-nav;
+
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+    }
+
+        a {
+            display: block;
+            text-decoration: none;
+            color: $color-text-nav;
+            text-transform: uppercase;
+            padding: 10px;
+            @include transition(color, 2s);
+
+
+        &:hover {
+            color: $color-hover-nav;
+        }
+
+        &.active {
+            color: $color-active-nav;
+        }
+    }
+}

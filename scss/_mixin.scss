@@ -1,0 +1,12 @@
+@mixin transition ($property, $duration, $ease: ease){
+    -webkit-transition: $property $duration $ease;
+    -moz-transition: $property $duration $ease;
+    -ms-transition: $property $duration $ease ;
+    -o-transition: $property $duration $ease;
+}
+
+@mixin center-flex {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
